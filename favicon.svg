@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="800" height="800" viewBox="0 0 800 800">
+  <title>Favicon — VA</title>
+  <desc>Monograma VA em roxo escuro, com fundo transparente.</desc>
+
+  <!-- Fundo intencionalmente transparente -->
+  <g fill="none" stroke="#5B3A82" stroke-width="46"
+     stroke-linecap="round" stroke-linejoin="round">
+    <!-- V -->
+    <path d="M145 190 L315 610 L485 190"/>
+    <!-- A -->
+    <path d="M365 610 L535 190 L705 610"/>
+    <path d="M445 430 H625"/>
+  </g>
+</svg>
