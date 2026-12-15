@@ -7,6 +7,11 @@
   <!-- Fundo intencionalmente transparente -->
   <g fill="none" stroke="#5B3A82" stroke-width="46"
      stroke-linecap="round" stroke-linejoin="round">
+    <style>
+      path{
+        stroke-width:10px;
+      }
+    </style>
     <!-- V -->
     <path d="M145 190 L315 610 L485 190"/>
     <!-- A -->
